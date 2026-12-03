@@ -147,6 +147,14 @@ Evaluation writes aggregate reports to `runs/evaluation/`. Exact reproduction of
 - Future experiments could evaluate a content-based fallback, select support thresholds on validation readers and use an untouched holdout for final comparison.
 - Offline precomputation could reduce the latency of uncached recommendations.
 
+## 7. AI-assisted development
+
+This project also served as an exploration of AI-assisted software development. I used large language models and coding agents extensively for implementation, debugging, testing and documentation.
+
+My primary contribution was the analytical direction: defining the problem, investigating data quality, shaping the recommendation strategy, making methodological decisions and interpreting results. AI tools contributed substantially to writing and refining the code; not every component was independently authored or reviewed by me in detail.
+
+The project illustrates how statistical knowledge and analytical judgment can be combined with AI-assisted development to build a working data science prototype. It was an exploratory development experience, not a controlled study of AI productivity.
+
 ## Credits and data sources
 
 Next Chapter uses the BookCrossing dataset collected by Cai-Nicolas Ziegler and Open Library catalog metadata. The repository includes aggregate analyses and fictional demo records, not the original reader data, metadata dumps or book covers.
