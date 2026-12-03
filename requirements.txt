@@ -1,0 +1,6 @@
+# Direct dependencies for Python 3.12 and Java 17.
+pyspark==4.0.1
+streamlit==1.68.0
+# Keep Streamlit's image and Arrow dependencies above audited vulnerable releases.
+pillow>=13,<14
+pyarrow>=23.0.1,<27

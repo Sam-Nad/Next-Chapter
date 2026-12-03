@@ -1,0 +1,4 @@
+file,rows,column_count,columns
+Books.csv,271360,8,"ISBN, Book-Title, Book-Author, Year-Of-Publication, Publisher, Image-URL-S, Image-URL-M, Image-URL-L"
+Users.csv,278858,3,"User-ID, Location, Age"
+Ratings.csv,1149780,3,"User-ID, ISBN, Book-Rating"

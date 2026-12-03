@@ -1,0 +1,111 @@
+{
+  "settings": {
+    "random_seed": 42,
+    "top_k": 10,
+    "max_queries": 200,
+    "spark_version": "4.0.1",
+    "like_threshold": 7,
+    "balanced_prior": 5,
+    "highly_rated_prior": 0.5,
+    "similarity_shrinkage": 5,
+    "similarity_method": "binary_like_cosine",
+    "split": "hash users into 10 buckets; test=0, validation=1, train=2..9",
+    "mapping": {
+      "source": "ol_dump_editions_2026-10-31.txt.gz",
+      "distinct_isbns": 341765,
+      "rated_isbns": 340556,
+      "mapped_rated_isbns": 264089,
+      "rated_isbns_absent_from_dump": 39003,
+      "rated_isbns_found_without_work_id": 2722,
+      "rated_isbns_with_conflicting_work_ids": 34742,
+      "explicit_rating_records": 433671,
+      "mapped_explicit_rating_records": 358264,
+      "conflicting_isbns": 34872,
+      "malformed_dump_records": 0
+    }
+  },
+  "data": {
+    "rating_rows_by_bucket": {
+      "2": 119345,
+      "9": 134601,
+      "7": 111045,
+      "3": 112808,
+      "8": 101881,
+      "4": 104193,
+      "5": 107505,
+      "0": 120020,
+      "6": 111767,
+      "1": 117848
+    },
+    "users_by_bucket": {
+      "2": 10510,
+      "9": 10359,
+      "3": 10554,
+      "7": 10569,
+      "4": 10633,
+      "5": 10503,
+      "8": 10518,
+      "0": 10486,
+      "1": 10526,
+      "6": 10625
+    },
+    "eligible_test_readers": 2117,
+    "evaluated_readers": 200,
+    "distinct_seed_works": 197,
+    "candidate_works": 109415,
+    "sampled_readers_other_liked_works": 1640,
+    "eligible_targets_for_sampled_readers": 1093
+  },
+  "results": [
+    {
+      "method": "popularity",
+      "queries": 200,
+      "hit_rate@10": 0.065,
+      "recall@10": 0.009978464590964591,
+      "ndcg@10": 0.01161869380346832,
+      "query_coverage@10": 1.0,
+      "list_fill@10": 1.0,
+      "catalog_coverage": 0.00011881369099300827
+    },
+    {
+      "method": "balanced",
+      "queries": 200,
+      "hit_rate@10": 0.04,
+      "recall@10": 0.011180555555555556,
+      "ndcg@10": 0.008354676000463822,
+      "query_coverage@10": 0.735,
+      "list_fill@10": 0.7315,
+      "catalog_coverage": 0.008097610016908102
+    },
+    {
+      "method": "highly_rated",
+      "queries": 200,
+      "hit_rate@10": 0.03,
+      "recall@10": 0.004861111111111111,
+      "ndcg@10": 0.004813408672588562,
+      "query_coverage@10": 0.735,
+      "list_fill@10": 0.7315,
+      "catalog_coverage": 0.009322304985605264
+    },
+    {
+      "method": "most_liked",
+      "queries": 200,
+      "hit_rate@10": 0.035,
+      "recall@10": 0.008093434343434344,
+      "ndcg@10": 0.006041099947023939,
+      "query_coverage@10": 0.735,
+      "list_fill@10": 0.7284999999999999,
+      "catalog_coverage": 0.007265914179957044
+    },
+    {
+      "method": "item_similarity",
+      "queries": 200,
+      "hit_rate@10": 0.015,
+      "recall@10": 0.00226010101010101,
+      "ndcg@10": 0.002667310315922168,
+      "query_coverage@10": 0.735,
+      "list_fill@10": 0.7284999999999999,
+      "catalog_coverage": 0.01160718365854773
+    }
+  ]
+}
